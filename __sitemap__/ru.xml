@@ -9,22 +9,16 @@
         <xhtml:link rel="alternate" href="https://necjar.com/ru" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt" hreflang="tt" />
         <image:image>
-            <image:loc>https://necjar.com/images/default.jpg</image:loc>
+            <image:loc>https://necjar.com/images/anna/Anna.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://necjar.com/images/anna/A10.mp4_20261126_165248.215.jpg</image:loc>
+            <image:loc>https://necjar.com/images/darkkadae/DarkKadae.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://necjar.com/images/darkkadae/default.jpg</image:loc>
+            <image:loc>https://necjar.com/images/qingsandkueens/MusettaAnna.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://necjar.com/images/qingsandkueens/default-1.jpg</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://necjar.com/images/hhh/hhh-traveler.jpg</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://necjar.com/images/hhh/hhh-digger.jpg</image:loc>
+            <image:loc>https://necjar.com/images/hhh/banner-16x9.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -314,23 +308,23 @@
     </url>
     <url>
         <loc>https://necjar.com/ru/play/dangerousdave</loc>
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/play/dangerousdave" hreflang="ru" />
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/play/dangerousdave" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/play/dangerousdave" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/play/dangerousdave" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/play/dangerousdave" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/play/dangerousdave" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/arntaj/1/1</loc>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/arntaj/1/1" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/arntaj/1/1" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/arntaj/1/1" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/arntaj/1/1" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/arntaj/1/1" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/arntaj/1/1" hreflang="tt" />
     </url>
     <url>
         <loc>https://necjar.com/ru/darkkadae/warlock/1</loc>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/darkkadae/warlock/1" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/darkkadae/warlock/1" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/darkkadae/warlock/1" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/darkkadae/warlock/1" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/ru/darkkadae/warlock/1" hreflang="ru" />
     </url>
     <url>
@@ -340,8 +334,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/1" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/1" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/1" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/1" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/1" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/2</loc>
@@ -350,8 +344,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/2" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/2" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/2" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/2" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/2" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/3</loc>
@@ -360,8 +354,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/3" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/3" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/3" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/3" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/3" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/4</loc>
@@ -370,8 +364,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/4" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/4" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/4" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/4" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/4" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/5</loc>
@@ -380,8 +374,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/5" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/5" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/5" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/5" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/5" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/6</loc>
@@ -390,8 +384,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/6" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/6" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/6" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/6" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/6" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/7</loc>
@@ -400,8 +394,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/7" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/7" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/7" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/7" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/7" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/8</loc>
@@ -410,8 +404,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/8" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/8" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/8" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/8" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/8" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/9</loc>
@@ -420,8 +414,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/9" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/9" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/9" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/9" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/9" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/10</loc>
@@ -430,8 +424,8 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/10" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/10" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/10" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/10" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/10" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/digger/pages</loc>
@@ -467,17 +461,17 @@
         </image:image>
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/pages" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/digger/pages" hreflang="en" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/pages" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/digger/pages" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/digger/pages" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/traveler/1</loc>
         <image:image>
             <image:loc>https://necjar.com/hhh/traveler/1/ru-0001.jpg</image:loc>
         </image:image>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/1" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/1" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/1" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/1" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/1" hreflang="ru" />
     </url>
     <url>
@@ -485,9 +479,9 @@
         <image:image>
             <image:loc>https://necjar.com/hhh/traveler/1/ru-0002.jpg</image:loc>
         </image:image>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/2" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/2" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/2" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/2" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/2" hreflang="ru" />
     </url>
     <url>
@@ -3455,9 +3449,9 @@
         <image:image>
             <image:loc>https://necjar.com/hhh/traveler/3/ru-0299.jpg</image:loc>
         </image:image>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/299" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/299" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/299" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/299" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/299" hreflang="ru" />
     </url>
     <url>
@@ -3465,19 +3459,19 @@
         <image:image>
             <image:loc>https://necjar.com/hhh/traveler/4/ru-0300.jpg</image:loc>
         </image:image>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/300" hreflang="tt" />
-        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/300" hreflang="ru" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/300" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/300" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/300" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/300" hreflang="ru" />
     </url>
     <url>
         <loc>https://necjar.com/ru/hhh/traveler/301</loc>
         <image:image>
             <image:loc>https://necjar.com/hhh/traveler/4/ru-0301.jpg</image:loc>
         </image:image>
-        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/301" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/301" hreflang="x-default" />
         <xhtml:link rel="alternate" href="https://necjar.com/hhh/traveler/301" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/hhh/traveler/301" hreflang="tt" />
         <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/301" hreflang="ru" />
     </url>
     <url>
@@ -7134,4 +7128,4 @@
         <xhtml:link rel="alternate" href="https://necjar.com/ru/hhh/traveler/pages" hreflang="ru" />
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v7.4.3 at 2026-12-22T17:55:26.714Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v7.4.3 at 2026-12-22T18:14:03.957Z -->
